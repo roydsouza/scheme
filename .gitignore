@@ -1,0 +1,15 @@
+# Racket/Scheme Compiled Artifacts
+compiled/
+doc/
+*.zo
+*.dep
+
+# Editor & System Clutter
+*~
+*.swp
+.DS_Store
+
+# Executables
+*.exe
+*.app
+

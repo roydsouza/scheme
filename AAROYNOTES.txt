@@ -1,0 +1,17 @@
+AntiGravity: Please ignore this file (it's for me, Roy.)
+
+When you sit down at Brouwer for your first Scheme session, use this prompt:
+
+*"AntiGravity, please read my Scheme CONTEXT.md. I am ready to begin.
+
+The Recap: Give me a 2-minute 'High-Density' summary of the difference between Linear Recursion and Tail Recursion. Why does it matter for the beauty of a Scheme program?
+
+The Challenge: Create scheme/learning/recursion_01.scm. Write a function signature for my-reverse using an accumulator to ensure it is tail-recursive. Leave the implementation as ... for me.
+
+The Aesthetic Goal: After I solve it, show me how to refactor it so it looks like it came straight out of 'The Little Schemer'."*
+
+Why Scheme fits your "Brouwer" vs "EventHorizon" split
+Brouwer (The Learning): Scheme is the ultimate "Brouwer" language. It is where you play with the Eval-Apply cycle. You can build a small domain-specific language that represents Buddhist logic—where you define rules for "Kamma" and "Vipaka" and let the Scheme interpreter evaluate the consequences of a "Mental Factor" list.
+
+EventHorizon (The Serious): While you likely won't write production blockchain code in Scheme, the Meta-Programming skills you learn here (especially Macros) will fundamentally change how you view Solidity or Rust macros on EventHorizon. You will start seeing code not as text, but as a tree of data.
+
